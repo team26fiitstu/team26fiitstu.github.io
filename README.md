@@ -28,7 +28,7 @@ Most changes do not touch any component.
 
 Each YAML file explains its fields at the top. Entries appear on the site in the order they are written.
 
-At the end of each sprint, the scrum master prepares the sprint documents, which the `naomi-documents` pipeline publishes to this repository. The repository owner then updates the roadmap in `src/data/progress.yaml`: the finished sprint becomes `done` and the next one `current`.
+At the end of each sprint, the scrum master prepares the sprint documents, which the `naomi-documents` pipeline publishes to this repository. The roadmap in `src/data/progress.yaml` needs no status updates: the site computes it from the date (semester start dates are in `src/site.ts`) and is rebuilt every night.
 
 Adding a report:
 

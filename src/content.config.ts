@@ -40,7 +40,6 @@ const progress = defineCollection({
     title: localized,
     semester: z.enum(['winter', 'summer']),
     week: z.number().int().positive(),
-    status: z.enum(['done', 'current', 'planned']),
   }),
 });
 

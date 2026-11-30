@@ -1,9 +1,19 @@
 ---
 import { getOrdered } from '../lib/collections';
 import { useI18n } from '../i18n';
+import { site } from '../site';
 
 const { locale, t } = useI18n(Astro.currentLocale);
-const milestones = await getOrdered('progress');
+
+// status from build date: last started = current
+const WEEK = 7 * 24 * 60 * 60 * 1000;
+const now = Date.now();
+const entries = await getOrdered('progress');
+const starts = entries.map(({ data }) => Date.parse(site.semesters[data.semester]) + (data.week - 1) * WEEK);
+const current = starts.findLastIndex((start) => start <= now);
+const milestones = entries.map(({ data }, i) => ({
+  data: { ...data, status: i < current ? 'done' : i === current ? 'current' : 'planned' },
+}));
 ---
 
 <ol class="timeline" tabindex="0">

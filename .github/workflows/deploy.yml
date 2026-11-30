@@ -4,6 +4,9 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+  # nightly rebuild keeps roadmap status current
+  schedule:
+    - cron: '15 0 * * *'
 
 permissions:
   contents: read
