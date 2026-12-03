@@ -1,0 +1,29 @@
+name: Preview publication policy
+
+on:
+  workflow_dispatch:
+    inputs:
+      pull_request:
+        description: Open website PR number
+        required: true
+        type: number
+
+permissions:
+  contents: read
+  pull-requests: read
+  actions: read
+
+jobs:
+  preview:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Evaluate publication provenance and report review status
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PR_NUMBER: ${{ inputs.pull_request }}
+        run: python3 scripts/preview-publication-policy.py "$PR_NUMBER"
