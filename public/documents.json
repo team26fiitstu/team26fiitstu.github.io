@@ -8,7 +8,7 @@
         "sk": "Návrh viacstavových choreografií"
       },
       "type": "deliverable",
-      "date": "2026-12-03",
+      "date": "2026-12-08",
       "pdf": "docs/multi-state-choreography-design.pdf"
     },
     {
@@ -18,7 +18,7 @@
         "sk": "Opis projektu a ciele"
       },
       "type": "deliverable",
-      "date": "2026-11-14",
+      "date": "2026-12-08",
       "pdf": "docs/project-description-goals.pdf"
     },
     {
@@ -28,7 +28,7 @@
         "sk": "Príručka bezpečnej práce s robotom a záznamov testov"
       },
       "type": "handbook",
-      "date": "2026-12-03",
+      "date": "2026-12-08",
       "pdf": "docs/robot-lab-safety-handbook.pdf"
     },
     {
@@ -38,7 +38,7 @@
         "sk": "Metodika správy backlogu"
       },
       "type": "methodology",
-      "date": "2026-12-03",
+      "date": "2026-12-08",
       "pdf": "docs/backlog-management-methodology.pdf"
     },
     {
@@ -48,7 +48,7 @@
         "sk": "Definícia dokončenia"
       },
       "type": "methodology",
-      "date": "2026-12-03",
+      "date": "2026-12-08",
       "pdf": "docs/definition-of-done.pdf"
     },
     {
@@ -58,7 +58,7 @@
         "sk": "Metodika dokumentácie"
       },
       "type": "methodology",
-      "date": "2026-12-03",
+      "date": "2026-12-08",
       "pdf": "docs/documentation-methodology.pdf"
     },
     {
@@ -68,7 +68,7 @@
         "sk": "Technická metodika"
       },
       "type": "methodology",
-      "date": "2026-12-03",
+      "date": "2026-12-08",
       "pdf": "docs/technical-methodology.pdf"
     },
     {
@@ -78,7 +78,7 @@
         "sk": "Metodika správy verzií"
       },
       "type": "methodology",
-      "date": "2026-12-03",
+      "date": "2026-12-08",
       "pdf": "docs/version-control-methodology.pdf"
     },
     {
