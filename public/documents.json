@@ -102,6 +102,26 @@
       "pdf": "docs/sprint-1-progress-report.pdf"
     },
     {
+      "id": "sprint-2-progress-report",
+      "name": {
+        "en": "Sprint 2 progress report",
+        "sk": "Progres tímu za šprint 2"
+      },
+      "type": "progress",
+      "date": "2026-11-24",
+      "pdf": "docs/sprint-2-progress-report.pdf"
+    },
+    {
+      "id": "sprint-3-progress-report",
+      "name": {
+        "en": "Sprint 3 progress report",
+        "sk": "Progres tímu za šprint 3"
+      },
+      "type": "progress",
+      "date": "2026-12-08",
+      "pdf": "docs/sprint-3-progress-report.pdf"
+    },
+    {
       "id": "sprint-0-retrospective",
       "name": {
         "en": "Sprint 0 retrospective",
@@ -120,6 +140,26 @@
       "type": "retrospective",
       "date": "2026-11-09",
       "pdf": "docs/sprint-1-retrospective.pdf"
+    },
+    {
+      "id": "sprint-2-retrospective",
+      "name": {
+        "en": "Sprint 2 retrospective",
+        "sk": "Retrospektíva šprintu 2"
+      },
+      "type": "retrospective",
+      "date": "2026-11-24",
+      "pdf": "docs/sprint-2-retrospective.pdf"
+    },
+    {
+      "id": "sprint-3-retrospective",
+      "name": {
+        "en": "Sprint 3 retrospective",
+        "sk": "Retrospektíva šprintu 3"
+      },
+      "type": "retrospective",
+      "date": "2026-12-08",
+      "pdf": "docs/sprint-3-retrospective.pdf"
     }
   ]
 }
